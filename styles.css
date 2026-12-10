@@ -483,3 +483,15 @@ h1.words.in .w > span { transform: none; }
 .card.wide .mini-chart { margin: 0; }
 .card.wide .links { margin: 18px 0 22px; display: flex; flex-wrap: wrap; gap: 6px 24px; }
 @media (max-width: 900px) { .card.wide { grid-template-columns: minmax(0, 1fr); } }
+
+/* Project groups, and a compact three-column set of cards */
+.group-head { font: 400 1.7rem/1.2 var(--serif); margin: 56px 0 10px; }
+.group-head + .cards { margin-top: 20px; }
+.cards.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.cards.three .card { padding: 26px; }
+.cards.three .card h3 { font-size: 1.35rem; }
+.cards.three .card p:not(.meta, .tags) { font-size: 0.9rem; margin-bottom: 18px; }
+@media (max-width: 1060px) { .cards.three { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 680px) { .cards.three { grid-template-columns: minmax(0, 1fr); } }
+.group-head + .section-note { margin-top: 0; margin-bottom: 26px; }
+@media (max-width: 680px) { .cards.three { gap: 14px; } .cards.three .card { padding: 20px 22px; } .cards.three .card .meta { margin-bottom: 12px; } }

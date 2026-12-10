@@ -38,7 +38,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261210030000">
+  <link rel="stylesheet" href="styles.css?v=20261210090000">
 </head>
 <body>
 
@@ -277,8 +277,6 @@
   <!-- ============ PROJECTS ============ -->
   <section id="projects" class="band">
     <header class="section-head reveal"><span class="num">03</span><h2>Projects</h2></header>
-    <p class="section-note reveal">Work done for a team uses licensed data and is internal to that team, so it is described here without results.</p>
-
     <div class="cards">
       <!-- To add a project: copy one whole <article class="card reveal">...</article> block,
            paste it where you want it to appear, and change the text. -->
@@ -297,7 +295,11 @@
           <figcaption>What goes with winning: change in win chance, in percentage points, when a team is clearly better than usual in one stat</figcaption>
         </figure>
       </article>
+    </div>
 
+    <h3 class="group-head reveal">For the Madison Capitols</h3>
+    <p class="section-note reveal">Work done for a team uses licensed data and is internal to that team, so it is described here without results.</p>
+    <div class="cards three">
       <article class="card reveal">
         <p class="meta"><span>2026 · Hockey</span><span class="pill">Internal</span></p>
         <h3>Opponent-adjusted team ratings and pre-scout reports</h3>
@@ -312,7 +314,7 @@
         <p class="tags"><span>R</span><span>Split-half reliability</span><span>Permutation testing</span></p>
       </article>
 
-      <article class="card reveal fit">
+      <article class="card reveal">
         <p class="meta"><span>2026 · Hockey</span><span class="pill">Internal</span></p>
         <h3>What goes with winning: a game-level model</h3>
         <p>An elastic-net model across every league game that identifies which parts of play go with winning and which lead to a positive expected-goal differential, re-fitted repeatedly so only durable signals are reported.</p>
@@ -320,18 +322,86 @@
       </article>
 
       <article class="card reveal">
+        <p class="meta"><span>2026 · Hockey</span><span class="pill">Internal</span></p>
+        <h3>Luck vs skill dashboard</h3>
+        <p>Compares actual goals with expected goals for teams, skaters and goalies to show who is running hot or cold, then estimates how much of each gap should last.</p>
+        <p class="tags"><span>R</span><span>Expected goals</span><span>Interactive dashboard</span></p>
+      </article>
+
+      <article class="card reveal">
+        <p class="meta"><span>2026 · Hockey</span><span class="pill">Internal</span></p>
+        <h3>Goaltender profiles</h3>
+        <p>An interactive profile for each goalie: goals saved above expected by situation, game-by-game form, splits, and how much rebound control helps or hurts.</p>
+        <p class="tags"><span>R</span><span>Goals saved above expected</span><span>Interactive dashboard</span></p>
+      </article>
+
+      <article class="card reveal">
+        <p class="meta"><span>2026 · Hockey</span><span class="pill">Internal</span></p>
+        <h3>What is a shot worth?</h3>
+        <p>Puts a goal value on goals, rebounds, held pucks and misses by counting what usually happens next, so a staff can see what hitting the net is worth.</p>
+        <p class="tags"><span>R</span><span>Expected value</span><span>Rebound modeling</span></p>
+      </article>
+
+      <article class="card reveal">
+        <p class="meta"><span>2026 · Hockey</span><span class="pill">Internal</span></p>
+        <h3>Which team habits carry over?</h3>
+        <p>Uses three past seasons to test which team habits repeat from the first half to the second, and which line up with better chances and results later.</p>
+        <p class="tags"><span>R</span><span>Multi-season testing</span><span>Partial correlation</span></p>
+      </article>
+
+      <article class="card reveal">
+        <p class="meta"><span>2026 · Hockey</span><span class="pill">Internal</span></p>
+        <h3>What makes a good skater in the numbers?</h3>
+        <p>Tests which individual numbers repeat and go with a better share of chances later, measured against teammates so a strong team doesn't make everyone look good.</p>
+        <p class="tags"><span>R</span><span>Split-half reliability</span><span>Permutation testing</span></p>
+      </article>
+
+      <article class="card reveal">
+        <p class="meta"><span>2026 · Hockey</span><span class="pill">Internal</span></p>
+        <h3>Neutral zone value model</h3>
+        <p>Estimates how often each way through the neutral zone ends in possession, and what carries, dump-ins and turnovers are worth in expected goals.</p>
+        <p class="tags"><span>R</span><span>Expected goals</span><span>Bootstrap</span></p>
+      </article>
+
+      <article class="card reveal">
+        <p class="meta"><span>2026 · Hockey</span><span class="pill">Internal</span></p>
+        <h3>Rush chances against</h3>
+        <p>Models what goes with giving up chances off the rush, after accounting for the opponent's style, and checks the answers on games it never saw.</p>
+        <p class="tags"><span>R</span><span>Elastic net</span><span>SHAP</span></p>
+      </article>
+
+      <article class="card reveal">
+        <p class="meta"><span>2026 · Hockey</span><span class="pill">Internal</span></p>
+        <h3>Winning-team template</h3>
+        <p>Breaks winning hockey into measurable pillars, then shows where a team stands against the rest of the league in each one.</p>
+        <p class="tags"><span>R</span><span>League benchmarking</span><span>Data visualization</span></p>
+      </article>
+
+      <article class="card reveal">
+        <p class="meta"><span>2026 · Hockey</span><span class="pill">Internal</span></p>
+        <h3>Analytics site for coaches</h3>
+        <p>A login-protected site that brings this work together for the staff. One update files the new data, reruns the analyses and republishes the pages.</p>
+        <p class="tags"><span>R</span><span>Automation</span><span>Cloudflare</span></p>
+      </article>
+    </div>
+
+    <h3 class="group-head reveal">Basketball</h3>
+    <div class="cards">
+      <article class="card reveal wide">
+        <div>
         <p class="meta"><span>2026 · Basketball</span></p>
         <h3>NBA shot make probability model</h3>
         <p>A model that estimates the probability an NBA shot is made from player-tracking and shot-context data. Four of the eleven most important features were ones I engineered, led by contester density, a defensive-pressure metric that ranked third, nearly level with dunks.</p>
+        <p class="links"><a href="projects/nba-shot-model.pdf" target="_blank" rel="noopener">Read the write-up →</a></p>
+        <p class="tags"><span>R</span><span>XGBoost</span><span>Feature engineering</span></p>
+        <!-- <p class="links"><a href="https://github.com/JoelJanssen27/REPO-NAME">Code on GitHub →</a></p> -->
+        </div>
         <figure class="mini-chart">
           <svg viewBox="0 0 320 197" role="img" aria-label="Bar chart of feature importance in the final XGBoost model. Shot distance leads at 0.33 gain; contester density, an engineered feature, is third at 0.13, nearly tied with dunk. Four of the top eleven features were engineered: contester density, player FG%, rim shot and closeout speed.">
             <text x="128" y="16.5" class="lab" text-anchor="end">Shot distance</text><rect x="134" y="8" width="150.0" height="11" rx="2" class="bar" style="--k:0"/><text x="289.0" y="16.5" class="val" style="--k:0">0.33</text><text x="128" y="33.5" class="lab" text-anchor="end">Shot type: dunk</text><rect x="134" y="25" width="60.0" height="11" rx="2" class="bar" style="--k:1"/><text x="199.0" y="33.5" class="val" style="--k:1">0.13</text><text x="128" y="50.5" class="lab eng" text-anchor="end">Contester density</text><rect x="134" y="42" width="59.1" height="11" rx="2" class="bar eng" style="--k:2"/><text x="198.1" y="50.5" class="val" style="--k:2">0.13</text><text x="128" y="67.5" class="lab" text-anchor="end">Closest defender distance</text><rect x="134" y="59" width="25.0" height="11" rx="2" class="bar" style="--k:3"/><text x="164.0" y="67.5" class="val" style="--k:3">0.06</text><text x="128" y="84.5" class="lab" text-anchor="end">Court location (x)</text><rect x="134" y="76" width="23.6" height="11" rx="2" class="bar" style="--k:4"/><text x="162.6" y="84.5" class="val" style="--k:4">0.05</text><text x="128" y="101.5" class="lab eng" text-anchor="end">Player FG%</text><rect x="134" y="93" width="21.8" height="11" rx="2" class="bar eng" style="--k:5"/><text x="160.8" y="101.5" class="val" style="--k:5">0.05</text><text x="128" y="118.5" class="lab eng" text-anchor="end">Rim shot</text><rect x="134" y="110" width="21.8" height="11" rx="2" class="bar eng" style="--k:6"/><text x="160.8" y="118.5" class="val" style="--k:6">0.05</text><text x="128" y="135.5" class="lab" text-anchor="end">Shooter speed</text><rect x="134" y="127" width="21.4" height="11" rx="2" class="bar" style="--k:7"/><text x="160.4" y="135.5" class="val" style="--k:7">0.05</text><text x="128" y="152.5" class="lab" text-anchor="end">Shot clock</text><rect x="134" y="144" width="17.3" height="11" rx="2" class="bar" style="--k:8"/><text x="156.3" y="152.5" class="val" style="--k:8">0.04</text><text x="128" y="169.5" class="lab" text-anchor="end">Court location (y)</text><rect x="134" y="161" width="13.2" height="11" rx="2" class="bar" style="--k:9"/><text x="152.2" y="169.5" class="val" style="--k:9">0.03</text><text x="128" y="186.5" class="lab eng" text-anchor="end">Closeout speed</text><rect x="134" y="178" width="12.3" height="11" rx="2" class="bar eng" style="--k:10"/><text x="151.3" y="186.5" class="val" style="--k:10">0.03</text>
           </svg>
           <figcaption>Feature importance (gain), final XGBoost model · <b>brass</b> = features I engineered</figcaption>
         </figure>
-        <p class="tags"><span>R</span><span>XGBoost</span><span>Feature engineering</span></p>
-        <p class="links"><a href="projects/nba-shot-model.pdf" target="_blank" rel="noopener">Read the write-up →</a></p>
-        <!-- <p class="links"><a href="https://github.com/JoelJanssen27/REPO-NAME">Code on GitHub →</a></p> -->
       </article>
     </div>
   </section>
