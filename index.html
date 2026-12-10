@@ -38,7 +38,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261112184500">
+  <link rel="stylesheet" href="styles.css?v=20261210030000">
 </head>
 <body>
 
@@ -282,6 +282,22 @@
     <div class="cards">
       <!-- To add a project: copy one whole <article class="card reveal">...</article> block,
            paste it where you want it to appear, and change the text. -->
+      <article class="card reveal wide">
+        <div>
+          <p class="meta"><span>2026 · Hockey</span><span class="pill">Public data</span></p>
+          <h3>NHL analytics, built on public data</h3>
+          <p>A team analyst's toolkit built from scratch on the NHL's public play-by-play: an expected-goals model, ratings for all 32 teams, a pre-scout for each of Chicago's opponents, and studies of luck, goaltending and what goes with winning. It updates itself every week during the season.</p>
+          <p class="links"><a href="https://joel-nhl-analytics.pages.dev" target="_blank" rel="noopener">Explore the site →</a> <a href="https://github.com/JoelJanssen27/nhl-analytics" target="_blank" rel="noopener">Code on GitHub →</a></p>
+          <p class="tags"><span>R</span><span>XGBoost</span><span>Ridge regression</span><span>GitHub Actions</span></p>
+        </div>
+        <figure class="mini-chart">
+          <svg viewBox="0 0 320 126" role="img" aria-label="Bar chart of what goes with winning an NHL game, in percentage points of win chance: 5v5 expected-goal share 10.3, 5v5 shots-on-goal share 7.7, penalties drawn minus taken 3.9, power play expected goals 2.2, penalty kill, fewer expected goals allowed, 2.1.">
+            <text x="136" y="18" class="lab eng" text-anchor="end">5v5 expected-goal share</text><rect x="142" y="8" width="132.0" height="14" rx="2" class="bar eng" style="--k:0"/><text x="279.0" y="18" class="val" style="--k:0">+10.3</text><text x="136" y="42" class="lab" text-anchor="end">5v5 shots-on-goal share</text><rect x="142" y="32" width="98.7" height="14" rx="2" class="bar" style="--k:1"/><text x="245.7" y="42" class="val" style="--k:1">+7.7</text><text x="136" y="66" class="lab" text-anchor="end">Penalties drawn minus taken</text><rect x="142" y="56" width="50.0" height="14" rx="2" class="bar" style="--k:2"/><text x="197.0" y="66" class="val" style="--k:2">+3.9</text><text x="136" y="90" class="lab" text-anchor="end">Power play expected goals</text><rect x="142" y="80" width="28.2" height="14" rx="2" class="bar" style="--k:3"/><text x="175.2" y="90" class="val" style="--k:3">+2.2</text><text x="136" y="114" class="lab" text-anchor="end">Penalty kill (fewer xG allowed)</text><rect x="142" y="104" width="26.9" height="14" rx="2" class="bar" style="--k:4"/><text x="173.9" y="114" class="val" style="--k:4">+2.1</text>
+          </svg>
+          <figcaption>What goes with winning: change in win chance, in percentage points, when a team is clearly better than usual in one stat</figcaption>
+        </figure>
+      </article>
+
       <article class="card reveal">
         <p class="meta"><span>2026 · Hockey</span><span class="pill">Internal</span></p>
         <h3>Opponent-adjusted team ratings and pre-scout reports</h3>

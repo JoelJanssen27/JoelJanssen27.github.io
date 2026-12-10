@@ -476,3 +476,10 @@ h1.words.in .w > span { transform: none; }
 .shot-layer.show { opacity: 1; }
 .field-hint { margin-left: 10px; color: var(--accent); opacity: 0; transition: opacity .35s; }
 .field-hint.show { opacity: 1; }
+
+/* A project card across both columns: text on the left, chart on the right */
+.card.wide { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 20px 48px; align-items: center; }
+.card.wide > div { display: flex; flex-direction: column; height: 100%; }
+.card.wide .mini-chart { margin: 0; }
+.card.wide .links { margin: 18px 0 22px; display: flex; flex-wrap: wrap; gap: 6px 24px; }
+@media (max-width: 900px) { .card.wide { grid-template-columns: minmax(0, 1fr); } }
